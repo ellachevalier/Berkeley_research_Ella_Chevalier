@@ -1,0 +1,17 @@
+                                             Damping parameters   Lande
+Elm Ion       WL_air(A) Excit(eV) log gf*   Rad.  Stark    Waals  factor   References
+'P 1',       10555.2380,    8.454, -1.000, 0.000, 0.000, 0.000, 99.000,'   1 wl:GUES   1 GUES   1 gf:GUES   1 GUES   1 GUES   1 GUES   1 GUES              P'
+'P 2',       10558.7318,   16.125,  0.105, 8.740,-4.600,-7.400,  0.690,'   2 wl:K12   2 K12   2 gf:K12   2 K12   2 K12   2 K12   2 K12             P+'
+'P 1',       10575.9410,    8.478, -1.000, 0.000, 0.000, 0.000, 99.000,'   1 wl:GUES   1 GUES   1 gf:GUES   1 GUES   1 GUES   1 GUES   1 GUES              P'
+'P 2',       10579.9628,   16.139,  0.389, 8.670,-4.940,-7.400,  1.030,'   2 wl:K12   2 K12   2 gf:K12   2 K12   2 K12   2 K12   2 K12             P+'
+'P 1',       10581.5770,    6.985,  0.450, 0.000, 0.000, 0.000, 99.000,'   3 wl:BSB   3 BSB   3 gf:BSB   3 BSB   3 BSB   3 BSB   3 BSB              P'
+'P 2',       10584.0959,   15.306, -1.876, 8.740,-5.020,-7.460,  1.470,'   2 wl:K12   2 K12   2 gf:K12   2 K12   2 K12   2 K12   2 K12             P+'
+'P 2',       10587.1895,   16.008,  0.164, 8.240,-4.870,-7.410,  0.570,'   2 wl:K12   2 K12   2 gf:K12   2 K12   2 K12   2 K12   2 K12             P+'
+'P 2',       10588.9165,   12.791, -2.318, 9.850,-5.790,-7.730,  1.240,'   2 wl:K12   2 K12   2 gf:K12   2 K12   2 K12   2 K12   2 K12             P+'
+'P 1',       10596.9030,    6.936, -0.210, 0.000, 0.000,-7.453, 99.000,'   3 wl:BSB   3 BSB   3 gf:BSB   3 BSB   3 BSB   3 BSB   4 BPM              P'
+* oscillator strengths were scaled by the solar isotopic ratios.
+ References:
+  1. Li 1 - K 5 Bell
+  2. Kurucz obs. energy level: P 2
+  3. VALD2: P 1
+  4. Van der Waals data

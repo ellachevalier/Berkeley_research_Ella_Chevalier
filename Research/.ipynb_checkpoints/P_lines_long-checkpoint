@@ -1,0 +1,44 @@
+                                                                     Lande factors        Damping parameters
+Elm Ion       WL_air(A)  log gf* E_low(eV) J lo  E_up(eV) J up   lower   upper    mean   Rad.  Stark    Waals
+'P 1',       10555.2380,  -1.000,  8.4536,  1.5,  9.6279,  2.5, 99.000, 99.000, 99.000, 0.000, 0.000, 0.000,
+  LS                                                             3s2.3p2.(3P).3d        4F
+  JK                                                           3s2.3p2.(3P<0>).4f    2[3]*
+'_          Li 1 - K 5 Bell    1 wl:GUES   1 gf:GUES   1 GUES   1 GUES   1 GUES   1 GUES   1 GUES   1 GUES   1 GUES    P'
+'P 2',       10558.7318,   0.105, 16.1252,  0.0, 17.2991,  1.0,  0.000,  0.690,  0.690, 8.740,-4.600,-7.400,
+  LS                                                                          3s2.3p.5p 3P
+  LS                                                                         3s2.3p.5d 3D*
+'_          Kurucz P II 2012   2 wl:K12   2 gf:K12   2 K12   2 K12   2 K12   2 K12   2 K12   2 K12   2 K12    P+'
+'P 1',       10575.9410,  -1.000,  8.4777,  3.5,  9.6497,  4.5, 99.000, 99.000, 99.000, 0.000, 0.000, 0.000,
+  LS                                                             3s2.3p2.(3P).3d        4F
+  JK                                                           3s2.3p2.(3P<1>).4f    2[4]*
+'_          Li 1 - K 5 Bell    1 wl:GUES   1 gf:GUES   1 GUES   1 GUES   1 GUES   1 GUES   1 GUES   1 GUES   1 GUES    P'
+'P 2',       10579.9627,   0.389, 16.1394,  1.0, 17.3110,  2.0,  1.470,  1.180,  1.030, 8.670,-4.940,-7.400,
+  LS                                                                          3s2.3p.5p 3P
+  LS                                                                         3s2.3p.5d 3D*
+'_          Kurucz P II 2012   2 wl:K12   2 gf:K12   2 K12   2 K12   2 K12   2 K12   2 K12   2 K12   2 K12    P+'
+'P 1',       10581.5770,   0.450,  6.9852,  2.5,  8.1567,  3.5, 99.000, 99.000, 99.000, 0.000, 0.000, 0.000,
+  LS                                                                3s2.3p2.(3P).4s     4P
+  LS                                                                    s2.3p2.(3P).4p 4D*
+'_          P 1 (VALD2)        3 wl:BSB   3 gf:BSB   3 BSB   3 BSB   3 BSB   3 BSB   3 BSB   3 BSB   3 BSB    P'
+'P 2',       10584.0959,  -1.876, 15.3065,  1.0, 16.4776,  0.0,  1.470,  0.000,  1.470, 8.740,-5.020,-7.460,
+  LS                                                                         3s2.3p.5s 3P*
+  LS                                                                          3s2.3p.5p 1S
+'_          Kurucz P II 2012   2 wl:K12   2 gf:K12   2 K12   2 K12   2 K12   2 K12   2 K12   2 K12   2 K12    P+'
+'P 2',       10587.1895,   0.164, 16.0076,  1.0, 17.1783,  2.0,  0.940,  0.690,  0.570, 8.240,-4.870,-7.410,
+  LS                                                                          3s2.3p.5p 1P
+  LS                                                                         3s2.3p.5d 3F*
+'_          Kurucz P II 2012   2 wl:K12   2 gf:K12   2 K12   2 K12   2 K12   2 K12   2 K12   2 K12   2 K12    P+'
+'P 2',       10588.9165,  -2.318, 12.7909,  1.0, 13.9615,  2.0,  0.510,  1.000,  1.240, 9.850,-5.790,-7.730,
+  LS                                                                          3s2.3p.4p 3D
+  LS                                                                            3s.3p3 1D*
+'_          Kurucz P II 2012   2 wl:K12   2 gf:K12   2 K12   2 K12   2 K12   2 K12   2 K12   2 K12   2 K12    P+'
+'P 1',       10596.9030,  -0.210,  6.9356,  0.5,  8.1053,  0.5, 99.000, 99.000, 99.000, 0.000, 0.000,-7.453,
+  LS                                                                3s2.3p2.(3P).4s     4P
+  LS                                                                    s2.3p2.(3P).4p 4D*
+'_          P 1 (VALD2)        3 wl:BSB   3 gf:BSB   3 BSB   3 BSB   3 BSB   3 BSB   3 BSB   4 BPM   3 BSB    P'
+* oscillator strengths were scaled by the solar isotopic ratios.
+ References:
+  1. Li 1 - K 5 Bell
+  2. Kurucz obs. energy level: P 2
+  3. VALD2: P 1
+  4. Van der Waals data
